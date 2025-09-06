@@ -4,10 +4,10 @@ Performs functions that are required before executing any code (Mostly only rend
 ## vcplib_FrameBegin()
 This may or may not be a 3DS exclusive, I genuinely have no idea, run this before running any drawing-related functions
 
-## vcplib_BeginTopScreen() (DS and 3DS exclusive)
+## vcplib_BeginTopScreen() (Dummy function on Wii)
 Do this before any drawing functions you want to use on the top screen
 
-## vcplib_BeginBottomScreen() (DS and 3DS exclusive)
+## vcplib_BeginBottomScreen() (Dummy function on Wii)
 Do this before any drawing functions you want to use on the bottom screen.
 
 ## vcplib_FrameEnd()
