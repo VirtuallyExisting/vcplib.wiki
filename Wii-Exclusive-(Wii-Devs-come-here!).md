@@ -15,7 +15,7 @@ After doing all that, you are now ready to use vcplib!
 ## Wii-Specific changes to your code
 Since images are NOT handled by vcplib, you have to change those to their GRRLIB counterparts:
 
-C2D_Sprite -> GRRLIB_texImg
+C2D_Image (DO NOT use C2D_Sprite) -> GRRLIB_texImg
 
 Another thing with sprites between both platforms is that on 3DS with citro2d they are converted into one .t3x file, while you still could make a spritesheet, it cannot be done in any of the same ways as on 3DS really, so you'll have to account for that too.
 
